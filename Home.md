@@ -11,6 +11,6 @@ His price
 * Search products by keyword
 * Consult a product
 * Update a product
-* Delete a product
-Data is stored in an H2 database Engine to simplify the test
+* Delete a product<br>
+Data is stored in an H2 database Engine to simplify the test<br>
 The layer respects MVC on the server side.
